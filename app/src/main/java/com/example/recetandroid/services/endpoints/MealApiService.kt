@@ -1,5 +1,6 @@
 package com.example.recetandroid.services.endpoints
 
+import com.example.recetandroid.services.models.MealResponse
 import retrofit2.http.GET
 import retrofit2.http.Query
 
