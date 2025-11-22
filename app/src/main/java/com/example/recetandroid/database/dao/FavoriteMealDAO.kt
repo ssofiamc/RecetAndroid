@@ -14,9 +14,9 @@ interface FavoriteMealDAO {
     fun getFavorites(): Flow<List<FavoriteMealEntity>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun insertFavorite(Meal: FavoriteMealEntity)
+    fun insertFavorite(meal: FavoriteMealEntity)
 
     @Delete
-    suspend fun deleteFavorite(Meal: FavoriteMealEntity)
+    fun deleteFavorite(meal: FavoriteMealEntity)
 
 }
